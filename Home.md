@@ -1,2 +1,3 @@
 # Welcome to the pidi-os wiki!
 Pidi-os is a simple unix-like operating system for i386 architecure.
+![](https://github.com/GandelXIV/pidi-os/blob/main/production/start-screenshot.png)
