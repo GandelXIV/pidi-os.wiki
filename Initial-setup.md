@@ -10,7 +10,8 @@ Then we need to install build dependencies to be able to compile the source code
 Here is an example on Ubunut/Debian:<br />
 `$ cat requirements.txt  # read requirements.txt`<br />
 `$ sudo apt install make gcc nasm aqemu   # install dependencies`<br />
-Once we do that, we need to compile the kernel (transform the kernel source code into the os-image) <br />
+# Building
+Once we are done with the setup, we need to compile the kernel (transform the kernel source code into the os-image) <br />
 `$ make`  <br />
 Now that we have to os-image, we can run it using an emulator. I am going to use qemu for example <br />
 `$ qemu-system-i386 dist/os-image.bin`
