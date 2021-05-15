@@ -14,7 +14,9 @@ For Arch based distros:<br />
 `$ cat requirements.txt  # read requirements.txt`<br />
 `$ sudo pacman -S make gcc nasm qemu qemu-arch-extra   # install dependencies`<br />
 # Building
-Once we are done with the setup, we need to compile the kernel (transform the kernel source code into the os-image). <br />
+First we will need to configure the makefile <br />
+`./configure` <br />
+Now we can compile the os (transform the os source code into the os-image). <br />
 `$ make`  <br />
 Now that we have to os-image, we can run it using an emulator. I am going to use qemu for example. <br />
 `$ qemu-system-i386 dist/os-image.bin`
