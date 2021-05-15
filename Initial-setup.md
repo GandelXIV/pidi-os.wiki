@@ -10,6 +10,9 @@ Then we need to install build dependencies to be able to compile the source code
 Here is an example on Ubunut/Debian:<br />
 `$ cat requirements.txt  # read requirements.txt`<br />
 `$ sudo apt install make gcc nasm aqemu   # install dependencies`<br />
+For Arch based distros:<br />
+`$ cat requirements.txt  # read requirements.txt`<br />
+`$ sudo pacman -S make gcc nasm qemu qemu-arch-extra   # install dependencies`<br />
 # Building
 Once we are done with the setup, we need to compile the kernel (transform the kernel source code into the os-image). <br />
 `$ make`  <br />
