@@ -1,4 +1,4 @@
-# Kernel
+# Kernel structure
 - [kernel.c](https://github.com/GandelXIV/pidi-os/blob/main/kernel/kernel.c) : Contains the main() function 
 - [kernel_entry.asm](https://github.com/GandelXIV/pidi-os/blob/main/kernel/kernel_entry.asm) : Calls the main() function :
 - [config.h](https://github.com/GandelXIV/pidi-os/blob/main/kernel/config.h) : stores kernel configuration :
